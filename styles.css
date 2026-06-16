@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+h1{
+    text-align: center;
+    color: #2563eb;
+}
+button{
+    background-color: #2563eb;
+    padding: 10px 18px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+button:hover{
+    background-color: #2563eb;
+}
+th{
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+}
+td{
+    padding: 10px;
+}
+tr{
+    text-align: center;
+}
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+tr:hover{
+    background-color: #dbeafe;
+}

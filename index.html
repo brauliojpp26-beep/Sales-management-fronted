@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sales Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Inventario de Celulares</h1>
+
+    <button onclick="cargarProductos()">
+        Ver Productos
+    </button>
+    <div style="margin: 20px 0; padding: 15px; border: 1px solid ; max-width: 300px;">
+        <h3>Agregar celular</h3>
+        <div style="margin-bottom: 10px;">
+            <input type="text" id = "nombre" placeholder="Nombre del Celular" style="width: 100%;">
+        </div>
+        <div style="margin-bottom: 10px;">
+            <input type="text" id = "precio" placeholder="Precio (ej:2499.99)" style="width: 100%;">
+        </div>
+        <div style="margin-bottom: 10px;">
+            <input type="text" id = "stock" placeholder="Stock disponible" style="width: 100%;">
+        </div>
+        <button onclick="guardarProducto()">Guardar Producto</button>
+    </div>
+
+    <table border = "1" id ="tablaProductos">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Precio</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+    <script src = "app.js"></script>
+</body>
+</html>
